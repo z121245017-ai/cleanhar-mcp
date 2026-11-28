@@ -1,0 +1,40 @@
+{
+  "name": "cleanhar-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, CLI, and GitHub Action to scrub HAR 1.2 archives, DevTools cURL dumps, HTTP traces, and JWTs with correlation-preserving HMAC-SHA256 tags and failure diagnostics.",
+  "type": "module",
+  "license": "MIT",
+  "author": "z121245017-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/z121245017-ai/cleanhar-mcp.git"
+  },
+  "homepage": "https://github.com/z121245017-ai/cleanhar-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/z121245017-ai/cleanhar-mcp/issues"
+  },
+  "bin": {
+    "cleanhar-mcp": "./bin/cleanhar-mcp.mjs",
+    "cleanhar-action": "./bin/github-action.mjs"
+  },
+  "main": "./src/mcpServer.mjs",
+  "scripts": {
+    "start": "node ./bin/cleanhar-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "har",
+    "redaction",
+    "secret-scanning",
+    "jwt",
+    "curl",
+    "github-actions",
+    "security",
+    "debugging"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,33 @@
+name: 'CleanHAR Secret & HAR Leak Gate'
+description: 'Block accidental unredacted .har archives, DevTools cURL dumps, and live Bearer/JWT/Cookie secrets in repository fixtures and docs.'
+author: 'z121245017-ai'
+
+branding:
+  icon: 'lock'
+  color: 'blue'
+
+inputs:
+  paths:
+    description: 'Newline-, comma-, or space-separated files or directories to scan (defaults to repository workspace).'
+    required: false
+    default: '.'
+  fail-on-secrets:
+    description: 'Exit 1 when unredacted HAR, cURL, Bearer, JWT, Basic, Cookie, DSN, or API key credentials are detected.'
+    required: false
+    default: 'true'
+  ignore:
+    description: 'Comma-separated directory or file names skipped during recursive workspace scanning.'
+    required: false
+    default: 'node_modules,.git,dist,build,coverage,vendor'
+
+outputs:
+  scanned-files:
+    description: 'Number of HAR, HTTP, cURL, env, and documentation fixture files inspected.'
+  secrets-found:
+    description: 'Total count of unredacted credential leaks detected.'
+  report-json:
+    description: 'Structured JSON summary of detected credential findings.'
+
+runs:
+  using: 'node20'
+  main: 'bin/github-action.mjs'
