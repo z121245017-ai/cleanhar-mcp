@@ -2,6 +2,10 @@
 
 [![z121245017-ai/cleanhar-mcp MCP server](https://glama.ai/mcp/servers/z121245017-ai/cleanhar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/z121245017-ai/cleanhar-mcp)
 
+> - **Interactive Browser Sandbox (6 Tools, Zero Upload)**: **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)** — Test companion offline PII sanitization, JSON/BigInt, and binary header forensic engines in browser RAM (`connect-src 'none'`).
+> - **Open-Core Edition Split**: This MIT repo provides the full local CLI, `stdio` MCP server, and `@v1` GitHub Action; NovaCraft's commercial Pro line adds portable air-gapped single-file HTML workbenches and batch audit reports.
+> - **Self-Serve Commercial Checkout**: Unlock single offline Pro studios (`$6.90–$9.90`) or the **8-in-1 Offline Developer Suite (`$29.00`)** via Base `USDC` / BSC `USDT` at **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)**.
+
 Zero-dependency, 100% offline **Model Context Protocol (`MCP`) Server**, **CLI**, and **GitHub Action** enabling AI coding agents (Claude Desktop, Cursor, Windsurf, Antigravity) and CI pipelines to debug authentication race conditions, `4xx`/`5xx`/CORS failures, and DevTools `Copy as cURL` traces with **`0%` raw secret exposure**.
 
 Instead of destructive `[REDACTED]` strings that hide token-refresh bugs, `cleanhar-mcp` replaces sensitive tokens with deterministic, ephemeral HMAC-SHA256 correlation tags such as `[JWT#1_9f4c · alg:HS256 · EXPIRED -10m]` vs `[JWT#2_3a81 · alg:HS256 · exp:+15m]`.
